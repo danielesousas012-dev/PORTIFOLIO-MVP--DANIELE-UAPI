@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Daniele Sousa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+ 
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">DS<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#cadastro">Solicitar Contato</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+ 
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#sobre" class="mob-link">Sobre</a></li>
+      <li><a href="#projetos" class="mob-link">Projetos</a></li>
+      <li><a href="#contato" class="mob-link">Contato</a></li>
+      <li><a href="#cadastro" class="mob-link">Solicitar Contato</a></li>
+    </ul>
+  </div>
+
+ 
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Estudante de TI</p>
+      <h1 class="hero-title reveal">
+        Criando experiências<br /><em>digitais notáveis</em>
+      </h1>
+      <a href="#projetos" class="btn-primary reveal">Ver Projetos</a>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+ 
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-img reveal">
+          <div class="img-wrapper">
+            <img
+              src="minha_foto.jpg"
+              alt="Foto de perfil de Daniele Sousa"
+            />
+          </div>
+          <div class="img-deco"></div>
+        </div>
+        <div class="sobre-text reveal">
+          <span class="section-label">— Sobre mim</span>
+          <h2>Daniele Sousa</h2>
+          <h3>Estudante de Tecnologia em sistemas para a internet</h3>
+          <p>
+            Sou estudante de Tecnologia em Sistemas para Internet, com foco
+             em desenvolvimento web. Tenho conhecimentos em HTML, CSS, 
+             JavaScript e lógica de programação, desenvolvendo soluções 
+             digitais modernas e funcionais.Também possuo formação
+              em Técnico em Administração e em Ciências Biológicas, 
+              o que contribui para uma visão analítica, organizada
+               e multidisciplinar. Estou em constante aprendizado, 
+               buscando evoluir na área de tecnologia e atuar como 
+               desenvolvedora.
+          </p>
+          <p>
+            Estou em constante aprendizado, buscando aprimorar minhas 
+            habilidades técnicas e acompanhar as tendências da área 
+            de tecnologia, com o objetivo de atuar como desenvolvedora 
+            e contribuir com projetos inovadores.
+          </p>
+          <div class="skills-list">
+            <span>Tecnologia</span>
+            <span>JavaScript</span>
+            <span>Administração</span>
+            <span>Logica de programação</span>
+            <span>CSS</span>
+            <span>Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projetos" class="projetos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">— Trabalhos</span>
+        <h2>Projetos em Destaque</h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Gerado via JS -->
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="contato" class="contato">
+    <div class="container">
+      <div class="contato-inner">
+        <div class="contato-text reveal">
+          <span class="section-label">— Vamos conversar</span>
+          <h2>Entre em Contato</h2>
+          <p>
+            Estou disponível para projetos freelance, colaborações e
+            oportunidades de trabalho.
+          </p>
+        </div>
+        <div class="contato-links reveal">
+          <a href="tel:+5586999999999" class="contato-item">
+            <div class="contato-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contato-label">Telefone</span>
+              <span class="contato-value">+55 (86) 99999-9999</span>
+            </div>
+          </a>
+          <a href="mailto:danielsousa@exemplo.com" class="contato-item">
+            <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contato-label">Email</span>
+              <span class="contato-value">danielesousa@exemplo.com</span>
+            </div>
+          </a>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="cadastro" class="cadastro">
+    <div class="container">
+      <div class="cadastro-inner">
+        <div class="cadastro-text reveal">
+          <span class="section-label">— Solicitar Contato</span>
+          <h2>Vamos trabalhar juntos?</h2>
+          <p>
+            Preencha o formulário ao lado com seus dados e me conte um pouco
+            sobre o seu projeto. Retorno em até 24 horas!
+          </p>
+          <ul class="cadastro-beneficios">
+            <li><i class="fas fa-check-circle"></i> Resposta em até 24h</li>
+            <li><i class="fas fa-check-circle"></i> Orçamento sem compromisso</li>
+            <li><i class="fas fa-check-circle"></i> Atendimento personalizado</li>
+          </ul>
+        </div>
+        <div class="cadastro-form-wrap reveal">
+          <div class="form-card" id="formCard">
+            <h3>Seus dados</h3>
+            <div class="form-group">
+              <label for="inputNome">Nome completo</label>
+              <div class="input-wrapper">
+                <i class="fas fa-user"></i>
+                <input type="text" id="inputNome" placeholder="João Silva" autocomplete="name" />
+              </div>
+              <span class="field-error" id="erroNome"></span>
+            </div>
+            <div class="form-group">
+              <label for="inputEmail">E-mail</label>
+              <div class="input-wrapper">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="inputEmail" placeholder="joao@email.com" autocomplete="email" />
+              </div>
+              <span class="field-error" id="erroEmail"></span>
+            </div>
+            <div class="form-group">
+              <label for="inputTelefone">Telefone / WhatsApp</label>
+              <div class="input-wrapper">
+                <i class="fas fa-phone"></i>
+                <input type="tel" id="inputTelefone" placeholder="(00) 90000-0000" autocomplete="tel" maxlength="15" />
+              </div>
+              <span class="field-error" id="erroTelefone"></span>
+            </div>
+            <div class="form-group">
+              <label for="inputMensagem">Mensagem <span class="optional">(opcional)</span></label>
+              <div class="input-wrapper textarea-wrap">
+                <i class="fas fa-comment-dots"></i>
+                <textarea id="inputMensagem" rows="3" placeholder="Conte um pouco sobre seu projeto..."></textarea>
+              </div>
+            </div>
+            <button class="btn-submit" id="btnSubmit" type="button">
+              <span>Enviar Solicitação</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+
+          <!-- Mensagem de sucesso -->
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h3>Solicitação enviada!</h3>
+            <p>Obrigado, <strong id="successNome"></strong>! Recebi seus dados e entrarei em contato em breve.</p>
+            <button class="btn-novo" id="btnNovo">Enviar nova solicitação</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Daniele Sousa. Todos os direitos reservados.</p>
+      <p class="footer-sub">Feito com dedicação</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
